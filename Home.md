@@ -1,9 +1,9 @@
-Dans ce wiki, voici la documentation de Mon Parcellaire. Vous trouverez [ici, le Tutoriel de Mon Parcellaire](https://drive.google.com/file/d/16ii92Dc0bxOlhBxf_qCNTOGKTAkibayt/view?usp=sharing) près à imprimer. Il s'agit du regroupement :
-* d'un document utilisateur qui détaille l'usage de l'extension
+Dans ce wiki, voici la documentation de Mon Parcellaire. Vous trouverez [ici, le Tutoriel de Mon Parcellaire](https://drive.google.com/file/d/16ii92Dc0bxOlhBxf_qCNTOGKTAkibayt/view?usp=sharing) prêt à imprimer. Il s'agit du regroupement :
+* d'un document utilisateur qui détaille l'usage de l'extension (et aussi son installation)
 * de la description du référentiel de données
 * d'une mini formation à QGIS 3 pour les points utiles à Mon Parcellaire.
 
-A venir :
+A venir quelque tutos vidéo :
 * gérer votre atlas
 * partir avec QField sur le terrain
 * un géoPDF dans votre iphone
