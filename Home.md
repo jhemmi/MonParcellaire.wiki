@@ -3,6 +3,8 @@ Dans ce wiki, voici la documentation de Mon Parcellaire. Vous trouverez [ici, le
 * de la description du référentiel de données
 * d'une mini formation à QGIS 3 pour les points utiles à Mon Parcellaire.
 
+Pour une présentation générale, visitez [Mon Parcellaire](https://www.ma-sentienlle.eu)
+
 A venir quelque tutos vidéo :
 * gérer votre atlas
 * partir avec QField sur le terrain
