@@ -5,12 +5,12 @@ Dans ce wiki, voici la documentation de Mon Parcellaire. Vous trouverez [ici, le
 
 Pour une présentation générale, visitez [Mon Parcellaire](https://www.ma-sentinelle.eu/Services/mon-parcellaire)
 
-A venir quelque tutos vidéo :
+A venir quelques tutoriels en vidéo :
 * gérer votre atlas
 * partir avec QField sur le terrain
 * un géoPDF dans votre iphone
 
-Vous aussi proposez votre cas d'usage dans ce wiki.
+Vous aussi, proposez votre cas d'usage dans ce wiki.
 
 La Version 1.1 est sortie le 1er avril 2020 sous github. La 1.0 est disponible comme une extension de QGIS3.
 Vous pouvez faire des retours ou des propositions [dans les issues](https://github.com/jhemmi/MonParcellaire/issues).
