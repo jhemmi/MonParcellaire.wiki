@@ -12,6 +12,6 @@ A venir quelques tutoriels en vidéo :
 
 Vous aussi, proposez votre cas d'usage dans ce wiki.
 
-La Version 1.1 est sortie le 1er avril 2020 sous github. La 1.0 est disponible comme une extension de QGIS3.
+La Version 1.1 est sortie le 1er avril 2020 sous github. Elle est disponible comme une extension de QGIS3.
 Vous pouvez faire des retours ou des propositions [dans les issues](https://github.com/jhemmi/MonParcellaire/issues).
 
