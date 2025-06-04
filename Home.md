@@ -9,6 +9,6 @@ A venir quelques tutoriels en vidéo :
 
 Vous aussi, proposez votre cas d'usage dans ce wiki.
 
-La Version 1.2.6 est sortie le 1er février 2021 sous github. Elle est disponible comme une extension de QGIS3.
+La Version 3.34.10 permet de synthroniser un parcellaire de vignes exporté de Mes Parcelles. En option, on peut récupérer l'orientation et synchroniser les informations de l'etude terroir de Fronton (c'est deux options sont spécifique pour le vignoble de Fronton. Elle est sortie le 6 juin 2025 sous github. Elle est en cours de test et livraison comme une extension de QGIS3.
 Vous pouvez faire des retours ou des propositions [dans les issues](https://github.com/jhemmi/MonParcellaire/issues).
 
