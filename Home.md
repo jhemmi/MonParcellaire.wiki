@@ -1,5 +1,5 @@
 Dans ce wiki, voici la documentation de Mon Parcellaire. Vous trouverez [ici, le Tutoriel de Mon Parcellaire](https://kdrive.infomaniak.com/app/share/1128404/c7367a69-6aa5-4273-bebd-f0c01c4667fb) prêt à imprimer. Il s'agit du regroupement :
-* d'un document utilisateur qui détaille l'usage de l'extension (et aussi son installation)
+* d'un document utilisateur qui détaille l'usage de l'extension en 3.34.13 (et aussi son installation)
 * de la description du référentiel de données
 * d'une mini formation à QGIS 3 pour les points utiles à Mon Parcellaire.
 
