@@ -9,7 +9,7 @@ A venir quelques tutoriels en vidéo :
 
 Vous aussi, proposez votre cas d'usage dans ce wiki.
 
-* La Version 3.34.13 permet de synthroniser un parcellaire de vignes exporté de Mes Parcelles. En option, on peut récupérer l'orientation et synchroniser les informations de l'étude terroir de Fronton (ces deux options sont spécifiques pour le vignoble de Fronton). 
+* La Version 3.34.13 permet de synchroniser un parcellaire de vignes exporté de Mes Parcelles. En option, on peut récupérer l'orientation et synchroniser les informations de l'étude terroir de Fronton (ces deux options sont spécifiques pour le vignoble de Fronton). 
 
 * La version 3.40.11 intègre une impression automatisée de plusieurs entitées (filtre et puis usage d'un atlas) 
 
